@@ -27,4 +27,4 @@
 
 ---
 
-📫 **Connect with me:**  [Email](akashtripathy598@gmail.com)
+📫 **Connect with me:**  akashtripathy598@gmail.com
