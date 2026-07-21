@@ -3,7 +3,7 @@
 
 - 📊 **Core Skills:** Data Analysis, ETL Pipelines, Data Modeling, EDA, KPI Dashboarding
 - 🛠️ **Tech Stack:** Python (Pandas, NumPy), SQL (MySQL), Microsoft Excel, Power BI, Tableau
-- 🎯 **Featured Project:** [Workforce Attrition Pipeline](https://github.com/Akash-Tripathy-dev/workforce-attrition-pipeline)
+- 🎯 **Featured Project:** [Workforce Attrition Pipeline](https://github.com/Akash-Tripathy-dev/workforce-attrition_pipeline)
 - 💼 **Open To:** Data Analyst, Business Intelligence (BI) Analyst, & Analytics Roles
 
 ---
@@ -21,7 +21,7 @@
 
 ### 📌 Featured Data Analytics Projects
 
-#### 1. 📊 [Workforce Attrition Analytics & Pipeline](https://github.com/Akash-Tripathy-dev/workforce-attrition-pipeline)
+#### 1. 📊 [Workforce Attrition Analytics & Pipeline](https://github.com/Akash-Tripathy-dev/workforce-attrition_pipeline)
 * **Stack:** Python, MySQL, Power BI, DAX
 * **Summary:** Built an end-to-end data pipeline to analyze workforce turnover drivers across 1,470 employee records. Preprocessed raw data in Python, performed batch ingestion into a MySQL relational database, and designed an executive Power BI dashboard exposing key turnover drivers (such as overtime impact and income thresholds).
 
